@@ -1,6 +1,6 @@
 # Marker Zoo: Support
 
-Marker Zoo is a coloring app for kids with 144 animal and dinosaur pictures.
+Marker Zoo is a coloring app for kids with 101 animal and dinosaur pictures.
 
 **How do I zoom in?** Pinch with two fingers on the picture.
 
