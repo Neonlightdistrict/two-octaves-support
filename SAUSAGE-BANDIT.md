@@ -1,6 +1,6 @@
-# Sausage Run: Support
+# Sausage Bandit: Support
 
-Sausage Run is an offline cartoon chase game for iPhone. You are a dog with stolen sausages, and the dog catcher is right behind you.
+Sausage Bandit is an offline cartoon chase game for iPhone. You are a dog with stolen sausages, and the dog catcher is right behind you.
 
 **How do I play?** Tap to jump. Tap again in the air to jump higher. Swipe down to drop fast.
 
@@ -14,4 +14,4 @@ Sausage Run is an offline cartoon chase game for iPhone. You are a dog with stol
 
 **Something wrong?** [Open a support request](https://github.com/Neonlightdistrict/two-octaves-support/issues/new). Requests are public, so please don't include personal information.
 
-[Privacy policy](SAUSAGE-RUN-PRIVACY.md)
+[Privacy policy](SAUSAGE-BANDIT-PRIVACY.md)
