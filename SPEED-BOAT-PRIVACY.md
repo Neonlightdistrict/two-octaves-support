@@ -10,7 +10,7 @@ Your coins, boats, maps and progress are saved only on your iPhone. Deleting the
 
 **Crash and performance data**
 
-The game is made with the Unity engine. Unity may automatically receive technical data from the game, such as crash reports, errors, performance data, basic device information and a random ID for that installation of the game. It is used to find and fix problems, not for ads or to track you. See [Unity's privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
+The game is made with the Unity engine. Unity may automatically receive technical data from the game, such as crash reports, errors, performance data, basic information about how the app is used, basic device information and a random ID for that installation of the game. It is used to find and fix problems, not for ads or to track you. See [Unity's privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 
 **Purchases**
 
